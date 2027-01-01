@@ -1,0 +1,135 @@
+{
+	"success": true,
+	"checks": [
+		{
+			"test": "Fresh synthetic dataset",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Idempotent seed",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Accepted proposal snapshots price and issue terms",
+			"pass": true,
+			"detail": "539500"
+		},
+		{
+			"test": "Layout, seating and catering fail independently",
+			"pass": true,
+			"detail": "Layout seats 82; requested 140. Catering needs 140; only 100 available. Seating needs 140; only 105 available."
+		},
+		{
+			"test": "Alternative respects the requested layout",
+			"pass": true,
+			"detail": "[{\"id\":8,\"room\":\"Dock Hall\",\"venue\":\"Quayside Pavilion\",\"quote\":810000}]"
+		},
+		{
+			"test": "Room overlap caused only by setup buffer",
+			"pass": true,
+			"detail": "Room overlap with VO-101 (setup/strike included). Catering needs 70; only 55 available. Seating needs 70; only 60 available."
+		},
+		{
+			"test": "Back-to-back buffered holds are permitted",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Failed variant does not persist",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Valid variation stages without changing booking",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Variation price is the full recalculation delta",
+			"pass": true,
+			"detail": "270500"
+		},
+		{
+			"test": "Late write failure rolls back reservation, allocations, revision and acceptance",
+			"pass": true,
+			"detail": "Booking could not be saved: Duplicated key: VO-101-R2 on field code of table Audit"
+		},
+		{
+			"test": "Rollback fixture removed",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Acceptance atomically moves the room and resources",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Staffing plan scales with the accepted attendance",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Pool and layout maintenance protects active holds",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Acceptance replay does not issue another revision",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Rejected variations cannot change the accepted booking",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Original and revised document totals remain reproducible",
+			"pass": true,
+			"detail": "Contract total  £5395.00 / Contract total  £8100.00"
+		},
+		{
+			"test": "Charges and credits are separate ledger entries",
+			"pass": true,
+			"detail": "668150"
+		},
+		{
+			"test": "Close-out refuses an unsettled balance",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Settlement posting is idempotent by reference",
+			"pass": true,
+			"detail": "Initial:  / Replay:  / Changed: Ledger reference already used for different details. / Due: 0"
+		},
+		{
+			"test": "Reconciled close-out records actual attendance and cost",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Cancellation tier boundary comes from the issued terms",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Cancellation releases room and preserves the retained fee",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Readiness gates reject unsigned proposal",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Weather parser validates payload and provenance",
+			"pass": true,
+			"detail": ""
+		}
+	]
+}

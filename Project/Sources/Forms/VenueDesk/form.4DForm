@@ -1,0 +1,593 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "width": 1140,
+  "height": 698,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "canvas": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 1140,
+          "height": 698,
+          "fill": "#f4f3ed",
+          "stroke": "#f4f3ed"
+        },
+        "rail": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 176,
+          "height": 698,
+          "fill": "#122a2e",
+          "stroke": "#122a2e"
+        },
+        "mark": {
+          "type": "rectangle",
+          "left": 20,
+          "top": 27,
+          "width": 15,
+          "height": 15,
+          "fill": "#ef926e",
+          "stroke": "#ef926e"
+        },
+        "brand": {
+          "type": "text",
+          "left": 43,
+          "top": 17,
+          "width": 120,
+          "height": 31,
+          "text": "VenueOps",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 24,
+          "stroke": "#ffffff",
+          "fontWeight": "bold"
+        },
+        "group": {
+          "type": "text",
+          "left": 20,
+          "top": 56,
+          "width": 143,
+          "height": 18,
+          "text": "LANTERN HOUSE GROUP",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 9,
+          "stroke": "#c5e1dc",
+          "fontWeight": "bold"
+        },
+        "navLabel": {
+          "type": "text",
+          "left": 20,
+          "top": 115,
+          "width": 144,
+          "height": 17,
+          "text": "WORKSPACES",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 10,
+          "stroke": "#ef926e",
+          "fontWeight": "bold"
+        },
+        "navPipeline": {
+          "type": "button",
+          "left": 17,
+          "top": 139,
+          "width": 142,
+          "height": 28,
+          "text": "Enquiry pipeline",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navPipeline.4dm"
+        },
+        "navCalendar": {
+          "type": "button",
+          "left": 17,
+          "top": 181,
+          "width": 142,
+          "height": 28,
+          "text": "Venue calendar",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navCalendar.4dm"
+        },
+        "navChange": {
+          "type": "button",
+          "left": 17,
+          "top": 223,
+          "width": 142,
+          "height": 28,
+          "text": "Change desk",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navChange.4dm"
+        },
+        "navProduction": {
+          "type": "button",
+          "left": 17,
+          "top": 265,
+          "width": 142,
+          "height": 28,
+          "text": "Production plan",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navProduction.4dm"
+        },
+        "navFinance": {
+          "type": "button",
+          "left": 17,
+          "top": 307,
+          "width": 142,
+          "height": 28,
+          "text": "Contract & ledger",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navFinance.4dm"
+        },
+        "navReference": {
+          "type": "button",
+          "left": 17,
+          "top": 349,
+          "width": 142,
+          "height": 28,
+          "text": "Rooms & stock",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navReference.4dm"
+        },
+        "navGuide": {
+          "type": "button",
+          "left": 17,
+          "top": 391,
+          "width": 142,
+          "height": 28,
+          "text": "Guided demo",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/navGuide.4dm"
+        },
+        "foot": {
+          "type": "text",
+          "left": 19,
+          "top": 566,
+          "width": 148,
+          "height": 45,
+          "text": "BRISTOL  /  OPERATIONS\nSYNTHETIC DEMO DATA",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 9,
+          "stroke": "#c5e1dc",
+          "fontWeight": "bold"
+        },
+        "theme": {
+          "type": "button",
+          "left": 18,
+          "top": 641,
+          "width": 140,
+          "height": 28,
+          "text": "Appearance",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/theme.4dm"
+        },
+        "kicker": {
+          "type": "text",
+          "left": 200,
+          "top": 23,
+          "width": 600,
+          "height": 21,
+          "text": "VENUE OPERATIONS  /  BRISTOL PORTFOLIO",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 10,
+          "stroke": "#9e482b",
+          "fontWeight": "bold"
+        },
+        "title": {
+          "type": "input",
+          "left": 199,
+          "top": 49,
+          "width": 914,
+          "height": 48,
+          "dataSource": "Form.heading",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 37,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "subtitle": {
+          "type": "input",
+          "left": 201,
+          "top": 98,
+          "width": 900,
+          "height": 27,
+          "dataSource": "Form.subtitle",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 14,
+          "stroke": "#475e62",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "card0": {
+          "type": "rectangle",
+          "left": 200,
+          "top": 136,
+          "width": 294,
+          "height": 70,
+          "fill": "#fcfdf8",
+          "stroke": "#c6d2cd"
+        },
+        "metric0": {
+          "type": "input",
+          "left": 213,
+          "top": 144,
+          "width": 270,
+          "height": 20,
+          "dataSource": "Form.metric0",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "stroke": "#475e62",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "value0": {
+          "type": "input",
+          "left": 212,
+          "top": 164,
+          "width": 274,
+          "height": 36,
+          "dataSource": "Form.value0",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 23,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "card1": {
+          "type": "rectangle",
+          "left": 507,
+          "top": 136,
+          "width": 294,
+          "height": 70,
+          "fill": "#fcfdf8",
+          "stroke": "#c6d2cd"
+        },
+        "metric1": {
+          "type": "input",
+          "left": 520,
+          "top": 144,
+          "width": 270,
+          "height": 20,
+          "dataSource": "Form.metric1",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "stroke": "#475e62",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "value1": {
+          "type": "input",
+          "left": 519,
+          "top": 164,
+          "width": 274,
+          "height": 36,
+          "dataSource": "Form.value1",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 23,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "card2": {
+          "type": "rectangle",
+          "left": 814,
+          "top": 136,
+          "width": 294,
+          "height": 70,
+          "fill": "#fcfdf8",
+          "stroke": "#c6d2cd"
+        },
+        "metric2": {
+          "type": "input",
+          "left": 827,
+          "top": 144,
+          "width": 270,
+          "height": 20,
+          "dataSource": "Form.metric2",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 11,
+          "stroke": "#475e62",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "value2": {
+          "type": "input",
+          "left": 826,
+          "top": 164,
+          "width": 274,
+          "height": 36,
+          "dataSource": "Form.value2",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 23,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "searchLabel": {
+          "type": "text",
+          "left": 200,
+          "top": 220,
+          "width": 105,
+          "height": 24,
+          "text": "FIND EVENTS",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 10,
+          "stroke": "#475e62",
+          "fontWeight": "bold"
+        },
+        "search": {
+          "type": "input",
+          "left": 305,
+          "top": 219,
+          "width": 211,
+          "height": 26,
+          "dataSource": "Form.search",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "stroke": "#17292d",
+          "fill": "#ffffff",
+          "enterable": true,
+          "multiline": "no",
+          "borderStyle": "solid"
+        },
+        "apply": {
+          "type": "button",
+          "left": 525,
+          "top": 217,
+          "width": 61,
+          "height": 28,
+          "text": "Find",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/apply.4dm"
+        },
+        "pin": {
+          "type": "button",
+          "left": 592,
+          "top": 217,
+          "width": 65,
+          "height": 28,
+          "text": "Pin filter",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/pin.4dm"
+        },
+        "list": {
+          "type": "listbox",
+          "left": 200,
+          "top": 255,
+          "width": 457,
+          "height": 357,
+          "listboxType": "collection",
+          "dataSource": "Form.rows",
+          "currentItemSource": "Form.selected",
+          "rowHeight": "30px",
+          "verticalAlign": "middle",
+          "events": [
+            "onSelectionChange"
+          ],
+          "method": "ObjectMethods/list.4dm",
+          "singleClickEdit": false,
+          "columns": [
+            {
+              "name": "col0",
+              "dataSource": "This.ref",
+              "width": 77,
+              "header": {
+                "name": "hdr0",
+                "text": "Ref"
+              }
+            },
+            {
+              "name": "col1",
+              "dataSource": "This.label",
+              "width": 238,
+              "header": {
+                "name": "hdr1",
+                "text": "Event"
+              }
+            },
+            {
+              "name": "col2",
+              "dataSource": "This.state",
+              "width": 133,
+              "header": {
+                "name": "hdr2",
+                "text": "State / slot"
+              }
+            }
+          ]
+        },
+        "panel": {
+          "type": "rectangle",
+          "left": 674,
+          "top": 219,
+          "width": 433,
+          "height": 393,
+          "fill": "#fcfdf8",
+          "stroke": "#c6d2cd"
+        },
+        "panelKicker": {
+          "type": "text",
+          "left": 690,
+          "top": 228,
+          "width": 400,
+          "height": 19,
+          "text": "SELECTED EVENT  /  LIVE RECORD",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 10,
+          "stroke": "#9e482b",
+          "fontWeight": "bold"
+        },
+        "focus": {
+          "type": "input",
+          "left": 688,
+          "top": 251,
+          "width": 398,
+          "height": 34,
+          "dataSource": "Form.focus",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 22,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "detail": {
+          "type": "input",
+          "left": 690,
+          "top": 289,
+          "width": 400,
+          "height": 224,
+          "dataSource": "Form.detail",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "yes",
+          "borderStyle": "none"
+        },
+        "argument": {
+          "type": "input",
+          "left": 690,
+          "top": 515,
+          "width": 401,
+          "height": 26,
+          "dataSource": "Form.argument",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "stroke": "#17292d",
+          "fill": "#ffffff",
+          "enterable": true,
+          "multiline": "no",
+          "borderStyle": "solid"
+        },
+        "action0": {
+          "type": "button",
+          "left": 690,
+          "top": 565,
+          "width": 128,
+          "height": 28,
+          "text": "Action",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/action0.4dm"
+        },
+        "action1": {
+          "type": "button",
+          "left": 823,
+          "top": 565,
+          "width": 128,
+          "height": 28,
+          "text": "Action",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/action1.4dm"
+        },
+        "action2": {
+          "type": "button",
+          "left": 956,
+          "top": 565,
+          "width": 128,
+          "height": 28,
+          "text": "Action",
+          "events": [
+            "onClick"
+          ],
+          "method": "ObjectMethods/action2.4dm"
+        },
+        "feedbackBand": {
+          "type": "rectangle",
+          "left": 200,
+          "top": 624,
+          "width": 907,
+          "height": 53,
+          "fill": "#dfebe5",
+          "stroke": "#dfebe5"
+        },
+        "feedback": {
+          "type": "input",
+          "left": 211,
+          "top": 633,
+          "width": 880,
+          "height": 34,
+          "dataSource": "Form.feedback",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "stroke": "#17292d",
+          "fill": "transparent",
+          "enterable": false,
+          "multiline": "yes",
+          "borderStyle": "none"
+        }
+      }
+    }
+  ],
+  "windowTitle": "VenueOps \u2014 Lantern House Group",
+  "method": "method.4dm",
+  "events": [
+    "onLoad",
+    "onCloseBox"
+  ]
+}

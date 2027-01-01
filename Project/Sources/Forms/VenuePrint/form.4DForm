@@ -1,0 +1,176 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "fixed",
+  "windowSizingY": "fixed",
+  "width": 505,
+  "height": 702,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "pages": [
+    {
+      "objects": {}
+    },
+    {
+      "objects": {
+        "banner": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 0,
+          "width": 505,
+          "height": 125,
+          "fill": "#122a2e",
+          "stroke": "#122a2e"
+        },
+        "rule": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 124,
+          "width": 505,
+          "height": 5,
+          "fill": "#ca6748",
+          "stroke": "#ca6748"
+        },
+        "brand": {
+          "type": "text",
+          "left": 22,
+          "top": 18,
+          "width": 460,
+          "height": 24,
+          "text": "VENUEOPS    /    LANTERN HOUSE GROUP",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 13,
+          "stroke": "#ef926e",
+          "fontWeight": "bold"
+        },
+        "title": {
+          "type": "input",
+          "left": 20,
+          "top": 47,
+          "width": 465,
+          "height": 49,
+          "dataSource": "Form.title",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 32,
+          "stroke": "#ffffff",
+          "fill": "#122a2e",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "ref": {
+          "type": "input",
+          "left": 23,
+          "top": 97,
+          "width": 455,
+          "height": 20,
+          "dataSource": "Form.reference",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "stroke": "#d3eae3",
+          "fill": "#122a2e",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "byline": {
+          "type": "input",
+          "left": 23,
+          "top": 149,
+          "width": 455,
+          "height": 28,
+          "dataSource": "Form.byline",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 16,
+          "stroke": "#17292d",
+          "fill": "#ffffff",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "rule2": {
+          "type": "rectangle",
+          "left": 23,
+          "top": 184,
+          "width": 459,
+          "height": 1,
+          "fill": "#c6d2cd",
+          "stroke": "#c6d2cd"
+        },
+        "body": {
+          "type": "input",
+          "left": 22,
+          "top": 204,
+          "width": 461,
+          "height": 396,
+          "dataSource": "Form.body",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 12,
+          "stroke": "#17292d",
+          "fill": "#ffffff",
+          "enterable": false,
+          "multiline": "yes",
+          "borderStyle": "none"
+        },
+        "totalRule": {
+          "type": "rectangle",
+          "left": 23,
+          "top": 606,
+          "width": 459,
+          "height": 2,
+          "fill": "#ca6748",
+          "stroke": "#ca6748"
+        },
+        "summary": {
+          "type": "input",
+          "left": 23,
+          "top": 618,
+          "width": 459,
+          "height": 34,
+          "dataSource": "Form.summary",
+          "dataSourceTypeHint": "text",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 17,
+          "stroke": "#17292d",
+          "fill": "#ffffff",
+          "enterable": false,
+          "multiline": "no",
+          "borderStyle": "none"
+        },
+        "foot": {
+          "type": "text",
+          "left": 23,
+          "top": 668,
+          "width": 459,
+          "height": 20,
+          "text": "OPERATIONS COPY  /  SYNTHETIC DEMONSTRATION",
+          "fontFamily": "Helvetica Neue",
+          "fontSize": 9,
+          "stroke": "#475e62",
+          "fontWeight": "bold"
+        },
+        "end": {
+          "type": "rectangle",
+          "left": 0,
+          "top": 701,
+          "width": 505,
+          "height": 1,
+          "fill": "#ffffff",
+          "stroke": "#ffffff"
+        }
+      }
+    }
+  ],
+  "printSettings": {
+    "orientation": "portrait"
+  },
+  "markerHeader": 0,
+  "markerBody": 702,
+  "markerFooter": 702
+}
