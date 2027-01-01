@@ -1,0 +1,82 @@
+---
+import '../showcase.css';
+const base = import.meta.env.BASE_URL;
+const asset = (path) => `${base}${path}`;
+const repo = 'https://github.com/miyako/4d-demo-venueops-ai';
+const documents = [
+  ['01 / SALES', 'Issued contract', 'Original R1 and accepted R2 remain reproducible from their stored service lines.', 'contract-r2.pdf'],
+  ['02 / PRODUCTION', 'Run sheet', 'Load-in, crew calls, suppliers, equipment holds and readiness in one printable plan.', 'run-sheet.pdf'],
+  ['03 / FINANCE', 'Settlement', 'Receipts, damage, credits, attendance and final margin, reconciled on the same record.', 'settlement.pdf'],
+];
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="VenueOps, a native 4D operations desk for multi-site event venues. Walk through a real late-change scenario and inspect the records it produces." />
+    <meta name="theme-color" content="#0b2328" />
+    <link rel="canonical" href={`${Astro.site?.origin}${base}`} />
+    <link rel="icon" href={asset('media/mark.svg')} type="image/svg+xml" />
+    <link rel="preload" as="image" href={asset('media/venue-axonometric.webp')} />
+    <title>VenueOps — The change desk for event venues</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="shell top">
+      <a class="wordmark" href={base} aria-label="VenueOps home"><img src={asset('media/mark.svg')} alt="" width="28" height="28" /> VenueOps</a>
+      <nav aria-label="Showcase"><a href="#change">The scenario</a><a href="#evidence">Evidence</a><a href={repo}>GitHub ↗</a></nav>
+    </header>
+    <main id="main">
+      <section class="shell hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> LANTERN HOUSE GROUP / FIELD DEMO</p>
+          <h1 id="hero-title">The room changed.<br /><em>The plan holds.</em></h1>
+          <p>VenueOps is a native 4D desktop workspace for the people who quote, crew and settle events across three venues.</p>
+          <div class="links"><a class="button" href="#change">Follow the change <span aria-hidden="true">↓</span></a><a class="pdf" href={asset('documents/venueops-brochure.pdf')}>Download brochure (PDF) ↗</a></div>
+        </div>
+        <figure class="blueprint">
+          <img src={asset('media/venue-axonometric.webp')} alt="Architectural illustration of a waterfront venue in section, showing an auditorium, banquet room and production space" width="1536" height="1024" />
+          <figcaption><span>FIG. 01</span> AN OPERATING PORTFOLIO IN SECTION <span>ILLUSTRATION</span></figcaption>
+        </figure>
+      </section>
+      <div class="spec"><div class="shell spec-inner"><span>01 / SALES → OPERATIONS → FINANCE</span><span>03 VENUES · 06 ROOMS · 18 LAYOUTS</span><span>BUILT IN NATIVE 4D</span></div></div>
+      <section id="change" class="shell content">
+        <p class="eyebrow"><span></span> FIELD NOTE 001 / HARBOUR DESIGN SUMMIT</p>
+        <h2>Fifty more guests.<br />One decision to get right.</h2>
+        <p class="lede">A confirmed 90-person event becomes a 140-person banquet. There is no room for a quiet overwrite: facilities, catering and finance all need the same answer.</p>
+        <div class="steps">
+          <article><p class="eyebrow">01 / DIAGNOSE</p><h3>82 seats, not 140.</h3><p>The existing room’s banquet layout is too small. The shared stock check also finds only 105 seats and 100 catering covers free.</p></article>
+          <article><p class="eyebrow">02 / REPRICE</p><h3>Move to Dock Hall.</h3><p>Dock Hall fits the requested layout and resource demand. The proposal records a £2,705 increase, without changing the live booking.</p></article>
+          <article><p class="eyebrow">03 / ACCEPT</p><h3>Issue revision 2.</h3><p>Acceptance rechecks availability and commits the new room, allocations and £8,100 contract together. Revision 1 stays intact.</p></article>
+        </div>
+        <figure class="capture">
+          <a href={asset('media/change-desk.png')} aria-label="Open full-size native change desk screenshot"><img src={asset('media/change-desk.png')} alt="Running native VenueOps change desk showing 90 accepted guests, a 140-guest request, three capacity failures and the Dock Hall suggestion" width="2280" height="1452" loading="lazy" /></a>
+          <figcaption><span>FIG. 02 / ACTUAL 4D WINDOW</span><span>Live fit calculation against synthetic demo data.</span></figcaption>
+        </figure>
+      </section>
+      <section id="evidence" class="evidence">
+        <div class="shell content">
+          <p class="eyebrow"><span></span> OUTPUTS / NATIVE 4D PRINTING</p>
+          <h2>The records you can keep.</h2>
+          <p class="lede">These sample documents were printed by the native application from the acceptance dataset, not assembled by the showcase.</p>
+          <div class="documents">
+            {documents.map(([number, title, detail, file]) => <article>
+              <p class="eyebrow">{number}</p><h3>{title}</h3><p>{detail}</p>
+              <a href={asset(`documents/${file}`)}>Open {title.toLowerCase()} (PDF) ↗</a>
+            </article>)}
+          </div>
+          <div class="secondary">
+            <figure class="capture"><a href={asset('media/venue-calendar.png')} aria-label="Open full-size native calendar screenshot"><img src={asset('media/venue-calendar.png')} alt="Native VenueOps calendar, showing the selected event's guest window and longer buffered room occupancy" width="2280" height="1452" loading="lazy" /></a><figcaption>FIG. 03 / VENUE CALENDAR</figcaption></figure>
+            <figure class="capture"><a href={asset('media/settlement-desk.png')} aria-label="Open full-size native settlement screenshot"><img src={asset('media/settlement-desk.png')} alt="Native dark appearance ledger showing a closed 140-person event with zero outstanding and £3,350 final margin" width="2280" height="1452" loading="lazy" /></a><figcaption>FIG. 04 / SETTLEMENT DESK · DARK APPEARANCE</figcaption></figure>
+          </div>
+          <p class="evidence-links"><a href={asset('documents/contract-r1.pdf')}>Compare the original R1 (PDF) ↗</a><a href={repo + '/blob/main/docs/evidence/README.md'}>Reproduce the verification ↗</a></p>
+        </div>
+      </section>
+    </main>
+    <footer class="shell bottom">
+      <div><p class="wordmark"><img src={asset('media/mark.svg')} alt="" width="24" height="24" /> VenueOps</p><p>Fictional venues, clients and business records.</p></div>
+      <a href={repo}>View project source ↗</a>
+    </footer>
+  </body>
+</html>

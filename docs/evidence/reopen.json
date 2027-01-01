@@ -1,0 +1,20 @@
+{
+	"success": true,
+	"checks": [
+		{
+			"test": "Closed event survives a separate 4D process",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Original commercial snapshot and settled ledger survive",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "Accepted variation and cancelled allocation state survive",
+			"pass": true,
+			"detail": ""
+		}
+	]
+}

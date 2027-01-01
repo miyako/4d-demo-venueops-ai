@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VenueOps | Field brief</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#102a2f;background:#e9ebe5;font:11pt/1.45 Arial,sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheet{width:210mm;height:297mm;margin:auto;padding:15mm 17mm;position:relative;background:#f5f4ea;overflow:hidden}
+.cover{break-after:page;background:#0b2328;color:#f3f2e8}
+.brand{display:flex;align-items:center;gap:3mm;font:bold 16pt Arial,sans-serif;letter-spacing:-.3pt}
+.brand img{width:9mm}
+.eyebrow{font:bold 8pt Arial,sans-serif;letter-spacing:1.4pt;color:#a24731}
+.cover .eyebrow{color:#f5a58a}
+h1,h2{font:normal 39pt/.96 Georgia,serif;letter-spacing:-1.8pt;margin:6mm 0}
+h1 em{color:#f5a58a}
+h2{font-size:33pt}
+.lead{font-size:13pt;width:151mm;margin:0 0 8mm}
+.cover .lead{color:#c5ded7}
+figure{margin:0}
+figure img{display:block;width:100%;border:1px solid #819695}
+figcaption{letter-spacing:1pt;font:bold 7.5pt Arial,sans-serif;margin-top:3mm}
+.spec{display:flex;justify-content:space-between;border-top:1px solid #617d7d;border-bottom:1px solid #617d7d;margin-top:8mm;padding:4mm 0;font:bold 8pt Arial,sans-serif;letter-spacing:1pt}
+.foot{position:absolute;bottom:11mm;left:17mm;right:17mm;display:flex;justify-content:space-between;font:8pt Arial,sans-serif;letter-spacing:.9pt;border-top:1px solid #819695;padding-top:3mm}
+.story{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:6mm 0}
+.story div{border-top:2px solid #a24731;padding-top:2.5mm;font-size:9.8pt}
+.story p{margin:1.5mm 0}
+.story strong{display:block}
+.results{border:1px solid #a9b7af;background:#e4eae0;padding:3.5mm 4mm;display:flex;justify-content:space-between;gap:3mm;font-size:9.3pt;margin-top:6mm}
+.results b{display:block;font-size:13pt}
+a{color:inherit}
+@media screen{.sheet{margin:1rem auto}}
+</style>
+<main>
+<section class="sheet cover">
+  <div class="brand"><img src="public/media/mark.svg" alt="">VenueOps</div>
+  <p class="eyebrow" style="margin-top:21mm">LANTERN HOUSE GROUP / FIELD DEMONSTRATION</p>
+  <h1>The room changed.<br><em>The plan holds.</em></h1>
+  <p class="lead">A native 4D desktop workspace for the people who quote, crew and settle events across a multi-site venue portfolio.</p>
+  <figure><img src="public/media/venue-axonometric.webp" alt="Editorial architectural illustration of a waterfront venue in section"><figcaption>FIG. 01 / VENUE PORTFOLIO IN SECTION / ILLUSTRATION</figcaption></figure>
+  <div class="spec"><span>03 VENUES</span><span>06 ROOMS</span><span>18 LAYOUTS</span><span>01 OPERATING RECORD</span></div>
+  <div class="foot"><span>VENUEOPS / FIELD BRIEF</span><span>01 / 02</span></div>
+</section>
+<section class="sheet">
+  <p class="eyebrow">FIELD NOTE 001 / HARBOUR DESIGN SUMMIT</p>
+  <h2>Fifty more guests.<br>One decision to get right.</h2>
+  <p class="lead">The client requests a 140-person banquet. The confirmed 90-person booking stays in place until the new plan passes checks and the client accepts.</p>
+  <div class="story">
+    <div><span class="eyebrow">01 / DIAGNOSE</span><strong>Find the constraints</strong><p>Glass Room Banquet seats 82. Shared seating and catering also come up short.</p></div>
+    <div><span class="eyebrow">02 / REPRICE</span><strong>Offer Dock Hall</strong><p>Dock Hall fits the layout and stock requirements. Stage the £2,705 difference.</p></div>
+    <div><span class="eyebrow">03 / ACCEPT</span><strong>Issue revision 2</strong><p>Commit room, allocations and price together. Keep the original contract reproducible.</p></div>
+  </div>
+  <figure><img src="public/media/change-desk.png" alt="Real screenshot of the VenueOps native desktop Change desk with the failed assessment and recommended room"><figcaption>FIG. 02 / ACTUAL NATIVE 4D DESKTOP CAPTURE / SYNTHETIC DATA</figcaption></figure>
+  <div class="results"><span><b>£8,100</b>Accepted contract</span><span><b>136 guests</b>Recorded attendance</span><span><b>£0</b>Outstanding after settlement</span></div>
+  <p>See the real screenshots and download the contract, run sheet and settlement at <a href="https://miyako.github.io/4d-demo-venueops-ai/">miyako.github.io/4d-demo-venueops-ai</a>.</p>
+  <div class="foot"><span>VENUEOPS / FICTIONAL BUSINESS RECORDS</span><span>02 / 02</span></div>
+</section>
+</main>
+</html>

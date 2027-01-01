@@ -1,0 +1,14 @@
+/Data/
+/DerivedData/
+/Project/DerivedData/
+/Logs/
+/userPreferences.*/
+/Libraries/lib4d-*.dylib
+**/node_modules/
+**/.astro/
+**/dist/
+*.4DD
+*.4DIndx
+*.journal
+*.4DSettings
+.DS_Store

@@ -1,0 +1,25 @@
+{
+	"success": true,
+	"checks": [
+		{
+			"test": "contract-r1.pdf",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "contract-r2.pdf",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "run-sheet.pdf",
+			"pass": true,
+			"detail": ""
+		},
+		{
+			"test": "settlement.pdf",
+			"pass": true,
+			"detail": ""
+		}
+	]
+}
